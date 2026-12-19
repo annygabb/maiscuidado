@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mais Cuidado: lembrete de remédio para idosos, com ligação e aviso para a família</title>
+<meta name="description" content="O Mais Cuidado lembra seus pais e avós de tomar o remédio, liga quando eles não confirmam e avisa a família se algo não vai bem. Lê a receita, mostra o que sai de graça e acha o melhor preço.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; form-action 'self'; base-uri 'self'; object-src 'none'; require-trusted-types-for 'script'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#0b3b35">
+<meta name="format-detection" content="telephone=no">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mais Cuidado">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Mais Cuidado: remédio na hora certa, família tranquila">
+<meta property="og:description" content="Lembrete no celular, ligação quando a pessoa não confirma e aviso para os filhos. Lê a receita, mostra o que sai de graça e acha o melhor preço.">
+<meta property="og:image" content="assets/img/abraco-896.webp">
+<meta property="og:image:width" content="896">
+<meta property="og:image:height" content="1088">
+<meta property="og:image:alt" content="Filha abraça a mãe idosa na mesa da cozinha">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="site.webmanifest">
+<link rel="preload" href="assets/fonts/plus-jakarta-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" type="image/avif" imagesrcset="assets/img/abraco-480.avif 480w, assets/img/abraco-896.avif 896w" imagesizes="(min-width: 960px) 440px, 86vw" fetchpriority="high">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/script.js" defer></script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "#org",
+      "name": "Mais Cuidado",
+      "logo": "favicon.svg",
+      "areaServed": {"@type": "City", "name": "São Paulo"}
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "Mais Cuidado",
+      "applicationCategory": "HealthApplication",
+      "operatingSystem": "iOS, Android, Web",
+      "inLanguage": "pt-BR",
+      "description": "Agente de IA que cuida do remédio do idoso junto com a família: lê a receita, mostra o que sai de graça, pesquisa preço nas farmácias, lembra na hora e liga se a pessoa esquecer.",
+      "publisher": {"@id": "#org"},
+      "offers": [
+        {"@type": "Offer", "name": "Grátis", "price": "0", "priceCurrency": "BRL"},
+        {"@type": "Offer", "name": "Mais Cuidado Família", "price": "29.90", "priceCurrency": "BRL"}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "pt-BR",
+      "mainEntity": [
+        {"@type": "Question", "name": "Precisa ter smartphone?", "acceptedAnswer": {"@type": "Answer", "text": "Quem toma o remédio, não: sem smartphone, o lembrete chega por ligação no celular ou no fixo. Quem cuida usa o app para cadastrar a receita, acompanhar o dia e receber os avisos."}},
+        {"@type": "Question", "name": "Quem fala na ligação?", "acceptedAnswer": {"@type": "Answer", "text": "Uma assistente virtual com voz, que se apresenta assim na primeira frase. Ela fala a senhora ou o senhor, diz o horário por extenso e não tem pressa."}},
+        {"@type": "Question", "name": "E se a pessoa disser que não está bem?", "acceptedAnswer": {"@type": "Answer", "text": "A família recebe o aviso com as palavras de quem atendeu. Em queda, dor no peito ou falta de ar, a assistente liga na hora para o primeiro contato da família e segue para o próximo se ninguém atender. Depois, liga de volta para quem pediu ajuda."}},
+        {"@type": "Question", "name": "O Mais Cuidado muda o remédio ou a dose?", "acceptedAnswer": {"@type": "Answer", "text": "Nunca. Ele segue a receita que a família conferiu. Mudança de remédio é com o médico."}},
+        {"@type": "Question", "name": "Conta como tomado quando a pessoa diz só tá bom?", "acceptedAnswer": {"@type": "Answer", "text": "Não. Só conta quando a pessoa diz claramente que tomou. Na dúvida, a dose fica sem confirmar e a família vê isso no app."}},
+        {"@type": "Question", "name": "Serve para pai, avó, avô ou tia?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. Serve para qualquer pessoa da família que toma remédio todo dia."}},
+        {"@type": "Question", "name": "O que vocês guardam?", "acceptedAnswer": {"@type": "Answer", "text": "O mínimo: sem CPF, sem endereço completo e sem diagnóstico. Gravações e transcrições das ligações são apagadas em 90 dias. Quem fez o cadastro baixa ou apaga tudo quando quiser."}}
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<svg class="sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-fone" viewBox="0 0 24 24"><path d="M6.5 3.5h3l1.5 4-2 1.5a11 11 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2 2A16 16 0 0 1 4.5 5.5a2 2 0 0 1 2-2z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+  <symbol id="i-sino" viewBox="0 0 24 24"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15zM10 20a2 2 0 0 0 4 0" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+  <symbol id="i-seta" viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-mais" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-voz" viewBox="0 0 24 24"><path d="M4 10v4M8 7v10M12 4v16M16 7v10M20 10v4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+  <symbol id="i-receita" viewBox="0 0 24 24"><path d="M6 3h9l3 3v15H6zM9 9h6M9 13h6M9 17h3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+  <symbol id="i-camera" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></g></symbol>
+  <symbol id="i-familia" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="8" cy="8" r="3"/><circle cx="17" cy="9.5" r="2.5"/><path d="M2.5 20a5.5 5.5 0 0 1 11 0M13.5 20a4 4 0 0 1 8 0"/></g></symbol>
+  <symbol id="i-dados" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v12c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12c0 1.7 3.1 3 7 3s7-1.3 7-3"/></g></symbol>
+  <symbol id="i-registro" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g></symbol>
+  <symbol id="i-app" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></g></symbol>
+  <symbol id="i-conector" viewBox="0 0 24 24"><path d="M9 7V3M15 7V3M6 7h12v4a6 6 0 0 1-12 0zM12 17v4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-cadeado" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></g></symbol>
+  <symbol id="i-alerta" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 2.5 20h19z"/><path d="M12 10v4M12 17h.01"/></g></symbol>
+  <symbol id="i-moeda" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M15 9.5c-.5-1-1.6-1.5-3-1.5-1.7 0-3 .9-3 2.1 0 2.9 6 1.5 6 4.3 0 1.2-1.3 2.1-3 2.1-1.4 0-2.6-.6-3.1-1.6M12 6.5V8M12 16.5V18"/></g></symbol>
+</svg>
+
+<a class="salto" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="topo">
+  <div class="contentor topo__barra">
+    <a class="logo" href="./" aria-label="Mais Cuidado, página inicial"><img src="assets/img/logo-maiscuidado.svg" width="718" height="80" alt=""></a>
+    <nav class="nav" aria-label="Principal">
+      <ul>
+        <li><a href="#como">Como funciona</a></li>
+        <li><a href="demo.html">Demonstração</a></li>
+        <li><a href="#preco">Preço</a></li>
+        <li><a href="#perguntas">Perguntas</a></li>
+      </ul>
+    </nav>
+    <a class="botao botao--coral botao--pequeno" href="#lista">Quero participar</a>
+  </div>
+</header>
+
+<main id="conteudo">
+
+  <!-- 1 · HERÓI -->
+  <section class="heroi" aria-labelledby="heroi-titulo">
+    <div class="contentor heroi__grade">
+      <div class="heroi__texto">
+        <p class="selo-topo"><span class="ponto" aria-hidden="true"></span>Em breve no iPhone e no Android · lista de espera aberta</p>
+        <h1 id="heroi-titulo" class="titulo-1">Remédio na hora certa. <em>Família tranquila.</em></h1>
+        <p class="heroi__entrada">O Mais Cuidado lembra seus pais e avós de tomar o remédio. Se não houver confirmação, a gente liga, pergunta como a pessoa está e se já tomou. Se algo não vai bem, você e seus irmãos ficam sabendo na hora.</p>
+        <div class="acoes">
+          <a class="botao botao--verde" href="#lista">Entrar na lista de espera</a>
+          <a class="botao botao--contorno" href="demo.html">Ver a demonstração</a>
+        </div>
+        <ul class="heroi__garantias">
+          <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Funciona em celular ou telefone fixo</li>
+          <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Quem toma o remédio não precisa mexer em app</li>
+        </ul>
+      </div>
+
+      <div class="heroi__visual">
+        <picture class="arco">
+          <source type="image/avif" srcset="assets/img/abraco-480.avif 480w, assets/img/abraco-896.avif 896w" sizes="(min-width: 960px) 440px, 86vw">
+          <img src="assets/img/abraco-480.webp" srcset="assets/img/abraco-480.webp 480w, assets/img/abraco-896.webp 896w" sizes="(min-width: 960px) 440px, 86vw" width="896" height="1088" alt="Filha abraça a mãe idosa na mesa da cozinha" fetchpriority="high" decoding="async">
+        </picture>
+        <div class="chamada" aria-hidden="true">
+          <span class="chamada__ic"><svg class="ic"><use href="#i-fone"/></svg></span>
+          <span class="chamada__txt"><small>Ligando · 8h15</small>Dona Cida</span>
+          <span class="chamada__onda"><svg class="ic"><use href="#i-voz"/></svg></span>
+        </div>
+        <p class="confirmado" aria-hidden="true"><svg class="ic"><use href="#i-check"/></svg>Remédio das 8h confirmado</p>
+      </div>
+    </div>
+
+    <div class="contentor">
+      <ul class="faixa-prova" aria-label="Experimente">
+        <li><a href="demo.html"><strong>Experimente a demonstração</strong> <svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg></a> sem cadastro</li>
+        <li><strong>Pessoas e dados fictícios</strong> em todos os exemplos</li>
+        <li><strong>Não substitui</strong> profissional de saúde. Emergência: SAMU, 192</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 2 · COMO FUNCIONA, EM 3 PASSOS -->
+  <section class="secao" id="como" aria-labelledby="como-titulo">
+    <div class="contentor">
+      <header class="cabeca cabeca--centro rv">
+        <p class="sobretitulo">Como funciona</p>
+        <h2 id="como-titulo" class="titulo-2">Três passos. Você configura uma vez, a gente acompanha todo dia.</h2>
+      </header>
+      <ol class="passos">
+        <li class="passo-card rv">
+          <span class="passo-card__num" aria-hidden="true">01</span>
+          <span class="passo-card__ic" aria-hidden="true"><svg class="ic"><use href="#i-camera"/></svg></span>
+          <h3>Foto da receita</h3>
+          <p>Fotografe a receita do médico, mesmo escrita à mão. A IA lê cada remédio, a dose e os horários. O que ficar ilegível volta marcado para você conferir.</p>
+        </li>
+        <li class="passo-card rv">
+          <span class="passo-card__num" aria-hidden="true">02</span>
+          <span class="passo-card__ic" aria-hidden="true"><svg class="ic"><use href="#i-sino"/></svg></span>
+          <h3>Lembrete na hora</h3>
+          <p>No horário, o celular dela mostra qual remédio tomar, com letra grande e um botão só: “Tomei”. Sem smartphone, o lembrete chega por ligação.</p>
+        </li>
+        <li class="passo-card passo-card--destaque rv">
+          <span class="passo-card__num" aria-hidden="true">03</span>
+          <span class="passo-card__ic" aria-hidden="true"><svg class="ic"><use href="#i-fone"/></svg></span>
+          <h3>Ligação e aviso</h3>
+          <p>Sem confirmação em 15 minutos, a assistente liga. Se ainda assim não der certo, a família recebe a ligação e o aviso no celular.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 3 · UMA MANHÃ, MINUTO A MINUTO -->
+  <section class="secao secao--areia" aria-labelledby="manha-titulo">
+    <div class="contentor">
+      <header class="cabeca rv">
+        <p class="sobretitulo">Uma manhã da Dona Cida</p>
+        <h2 id="manha-titulo" class="titulo-2">O que acontece quando ela não confirma o remédio</h2>
+        <p>Na maioria dos dias, tudo termina no “Tomei”. A ligação é para os dias de esquecimento, e o aviso, para quando nem a ligação resolve.</p>
+      </header>
+      <ol class="linha">
+        <li class="linha__item rv">
+          <time class="hora" datetime="08:00">8h00</time>
+          <p>O celular avisa: Losartana 50 mg, 1 comprimido. Ela ainda não tocou em “Tomei”.</p>
+        </li>
+        <li class="linha__item rv">
+          <time class="hora" datetime="08:15">8h15</time>
+          <p>Quinze minutos sem confirmação. A assistente liga, no celular ou no fixo, e primeiro quer saber como ela está.</p>
+          <blockquote class="fala">“Bom dia, Dona Cida! Aqui é a assistente virtual do Mais Cuidado. Como a senhora está?”</blockquote>
+        </li>
+        <li class="linha__item rv">
+          <time class="hora" datetime="08:16">8h16</time>
+          <p>Ela ainda não tomou. A assistente pede que tome agora e combina de ligar de novo em 15 minutos.</p>
+        </li>
+        <li class="linha__item linha__item--alerta rv">
+          <time class="hora" datetime="08:31">8h31</time>
+          <p>Não tomou ou não atendeu: a assistente liga para um dos filhos, um de cada vez. Todos recebem o aviso no celular e no e-mail.</p>
+          <blockquote class="fala">“Oi, Rafael. Aqui é do Mais Cuidado. Não consegui falar com a Dona Cida agora. Pode tentar falar com ela? Obrigada.”</blockquote>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 4 · A LIGAÇÃO E A SEGURANÇA -->
+  <section class="secao secao--escura" aria-labelledby="ligacao-titulo">
+    <div class="contentor seguranca">
+      <div class="seguranca__foto rv">
+        <picture class="circulo">
+          <source type="image/avif" srcset="assets/img/fixo-480.avif 480w, assets/img/fixo-896.avif 896w" sizes="(min-width: 960px) 420px, 80vw">
+          <img src="assets/img/fixo-480.webp" srcset="assets/img/fixo-480.webp 480w, assets/img/fixo-896.webp 896w" sizes="(min-width: 960px) 420px, 80vw" width="896" height="1088" alt="Idosa fala ao telefone sentada na poltrona" loading="lazy" decoding="async">
+        </picture>
+        <p class="etiqueta-flutua" aria-hidden="true"><svg class="ic"><use href="#i-voz"/></svg>Assistente virtual, sempre se apresenta</p>
+      </div>
+      <div class="texto rv">
+        <p class="sobretitulo sobretitulo--claro">Antes do remédio, a pessoa</p>
+        <h2 id="ligacao-titulo" class="titulo-2">Toda ligação começa perguntando como ela está</h2>
+        <p>Se ela disser que está cansada, com tontura ou com qualquer outra queixa, a família recebe um aviso com as palavras dela, do jeito que ela falou.</p>
+        <div class="emergencia">
+          <p class="emergencia__titulo"><svg class="ic" aria-hidden="true"><use href="#i-alerta"/></svg>Queda, dor no peito ou falta de ar</p>
+          <ol class="emergencia__passos">
+            <li>A assistente para de falar de remédio e avisa que vai chamar a família.</li>
+            <li>Desliga para deixar a linha livre e liga para o primeiro contato. Se ele não atender, segue para o próximo.</li>
+            <li>Dez minutos depois, liga de volta para ela para saber se alguém já chegou.</li>
+          </ol>
+        </div>
+        <p class="nota nota--clara">Não somos médicos e não damos conselho de saúde. Não mudamos dose nem tratamento. Em emergência, ligue para o SAMU, 192.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5 · OS DOIS APPS -->
+  <section class="secao secao--menta" id="apps" aria-labelledby="apps-titulo">
+    <div class="contentor">
+      <header class="cabeca cabeca--centro rv">
+        <p class="sobretitulo">Os apps</p>
+        <h2 id="apps-titulo" class="titulo-2">Um app para cada lado da família</h2>
+      </header>
+      <div class="apps">
+        <article class="app rv" aria-labelledby="app-familia">
+          <div class="app__palco">
+            <picture class="app__foto">
+              <source type="image/avif" srcset="assets/img/filha-480.avif 480w, assets/img/filha-896.avif 896w" sizes="(min-width: 960px) 360px, 70vw">
+              <img src="assets/img/filha-480.webp" srcset="assets/img/filha-480.webp 480w, assets/img/filha-896.webp 896w" sizes="(min-width: 960px) 360px, 70vw" width="896" height="1088" alt="Filha acompanha pelo celular o dia da mãe" loading="lazy" decoding="async">
+            </picture>
+            <div class="celular" role="img" aria-label="Tela Hoje no app da família: dois remédios confirmados de manhã, dois agendados para as 20h, o resumo da ligação das 8h15 e o aviso de que a caixa de Rosuvastatina acaba em 4 dias.">
+              <div class="celular__tela" aria-hidden="true">
+                <p class="celular__ola">Olá, Juliana</p>
+                <p class="celular__titulo">Hoje, quarta</p>
+                <ul class="doses">
+                  <li class="dose dose--ok"><span class="dose__marca"><svg class="ic"><use href="#i-check"/></svg></span>Losartana 50 mg<small>Tomou às 8:02</small></li>
+                  <li class="dose dose--ok"><span class="dose__marca"><svg class="ic"><use href="#i-check"/></svg></span>Metformina 850 mg<small>Tomou às 8:17</small></li>
+                  <li class="dose"><span class="dose__marca"></span>Rosuvastatina 10 mg<small>Às 20:00</small></li>
+                </ul>
+                <p class="celular__ligacao"><small>Ligação das 8:15</small>“Estou bem, só um pouco cansada.”</p>
+                <p class="celular__alerta">A Rosuvastatina acaba em 4 dias.</p>
+              </div>
+            </div>
+          </div>
+          <h3 id="app-familia" class="app__titulo">Para quem cuida</h3>
+          <p>Na tela Hoje, cada remédio aparece com o horário e o que aconteceu. Todo aviso fica guardado, então o irmão que entrou depois também vê. No fim do mês, um calendário mostra os dias completos, os que precisaram de ligação e os sem confirmação, e vira um PDF para levar à consulta. Quando a caixa está acabando, você é avisado antes de faltar.</p>
+        </article>
+
+        <article class="app rv" aria-labelledby="app-idoso">
+          <div class="app__palco">
+            <picture class="app__foto">
+              <source type="image/avif" srcset="assets/img/tomei-480.avif 480w, assets/img/tomei-896.avif 896w" sizes="(min-width: 960px) 360px, 70vw">
+              <img src="assets/img/tomei-480.webp" srcset="assets/img/tomei-480.webp 480w, assets/img/tomei-896.webp 896w" sizes="(min-width: 960px) 360px, 70vw" width="896" height="1088" alt="Idosa confirma no celular que tomou o remédio" loading="lazy" decoding="async">
+            </picture>
+            <div class="celular celular--idoso" role="img" aria-label="Tela de quem toma o remédio: hora do remédio, 8:00, Losartana, 1 comprimido com água, com um botão grande Tomei e outro para ligar para a família.">
+              <div class="celular__tela" aria-hidden="true">
+                <p class="celular__ola">Bom dia, Cida</p>
+                <p class="celular__titulo">Hora do remédio</p>
+                <div class="lembrete">
+                  <span class="lembrete__hora">8:00</span>
+                  <span class="lembrete__nome">Losartana</span>
+                  <small>1 comprimido, com água</small>
+                </div>
+                <span class="tomei">Tomei</span>
+                <span class="ligar">Ligar para a família</span>
+              </div>
+            </div>
+          </div>
+          <h3 id="app-idoso" class="app__titulo">Para quem toma o remédio</h3>
+          <p>Uma coisa por tela, letra grande, nada para configurar: qual remédio, a dose e o botão “Tomei”. Tem também um botão grande para ligar para a família quando quiser. Quem cadastra tudo é a família, e ninguém recebe ligação sem aceite.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6 · A CONVERSA CONTINUA SUA -->
+  <section class="secao secao--curta" aria-labelledby="conversa-titulo">
+    <div class="contentor">
+      <div class="conversa rv">
+        <picture class="conversa__img">
+          <source type="image/avif" srcset="assets/img/almoco-480.avif 480w, assets/img/almoco-1344.avif 1344w" sizes="(min-width: 960px) 700px, 92vw">
+          <img src="assets/img/almoco-480.webp" srcset="assets/img/almoco-480.webp 480w, assets/img/almoco-1344.webp 1344w" sizes="(min-width: 960px) 700px, 92vw" width="1344" height="768" alt="Idosa sorri em almoço de família com o filho e a filha" loading="lazy" decoding="async">
+        </picture>
+        <div class="conversa__texto">
+          <h2 id="conversa-titulo" class="titulo-3">A ligação do remédio é nossa. A do domingo continua sua.</h2>
+          <p>A assistente liga para falar do remédio daquele horário e saber se está tudo bem. A conversa sobre o neto, a novela e o almoço de domingo fica com você.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7 · ECONOMIA: DE GRAÇA E MELHOR PREÇO -->
+  <section class="secao" aria-labelledby="economia-titulo">
+    <div class="contentor">
+      <header class="cabeca rv">
+        <p class="sobretitulo">Economia</p>
+        <h2 id="economia-titulo" class="titulo-2">Antes de comprar, a gente procura o caminho mais barato</h2>
+      </header>
+      <div class="economia">
+        <div class="economia__foto rv">
+          <picture class="foto">
+            <source type="image/avif" srcset="assets/img/maos-480.avif 480w, assets/img/maos-896.avif 896w" sizes="(min-width: 960px) 380px, 92vw">
+            <img src="assets/img/maos-480.webp" srcset="assets/img/maos-480.webp 480w, assets/img/maos-896.webp 896w" sizes="(min-width: 960px) 380px, 92vw" width="896" height="1088" alt="Mãos de mãe e filha sobre a receita médica" loading="lazy" decoding="async">
+          </picture>
+          <div class="cartao cartao--receita" role="img" aria-label="Remédios lidos da receita: Losartana 50 mg às 8h e 20h, Metformina 850 mg às 8h e 20h, Rosuvastatina 10 mg às 20h.">
+            <p class="cartao__rotulo" aria-hidden="true">Lido da receita · confira</p>
+            <dl class="tabela" aria-hidden="true">
+              <div><dt>Losartana 50 mg</dt><dd>8h e 20h</dd></div>
+              <div><dt>Metformina 850 mg</dt><dd>8h e 20h</dd></div>
+              <div><dt>Rosuvastatina 10 mg</dt><dd>20h</dd></div>
+            </dl>
+          </div>
+        </div>
+
+        <article class="economia__bloco rv" aria-labelledby="gratis-titulo">
+          <span class="economia__ic" aria-hidden="true"><svg class="ic"><use href="#i-receita"/></svg></span>
+          <h3 id="gratis-titulo">O que sai de graça</h3>
+          <p>Cada remédio da receita é comparado com o Farmácia Popular, com os remédios dos postos de saúde (REMUME de São Paulo) e com o Alto Custo do estado. O mapa mostra as farmácias credenciadas e os postos mais perto.</p>
+          <ul class="selos">
+            <li>Losartana <strong>grátis no Farmácia Popular</strong></li>
+            <li>Metformina <strong>grátis</strong></li>
+            <li>Sacubitril valsartana <strong>Alto Custo</strong></li>
+          </ul>
+          <p class="nota">No Alto Custo, o app mostra quais papéis levar e quando o laudo vence. Por enquanto, na cidade de São Paulo.</p>
+        </article>
+
+        <article class="economia__bloco rv" aria-labelledby="melhor-titulo">
+          <span class="economia__ic" aria-hidden="true"><svg class="ic"><use href="#i-moeda"/></svg></span>
+          <h3 id="melhor-titulo">O que não é, pelo melhor preço</h3>
+          <p>O app mostra o preço máximo que a farmácia pode cobrar, pela tabela oficial CMED. E a assistente liga para as farmácias perto da casa, pergunta se tem o genérico e quanto custa cada caixa.</p>
+          <div class="cartao cartao--farmacia" role="img" aria-label="Resultado da ligação para a farmácia: Rosuvastatina 10 mg tem na loja; genérico R$ 21,90; referência R$ 48,50; o genérico está abaixo do preço máximo.">
+            <div aria-hidden="true">
+              <p class="cartao__rotulo"><svg class="ic"><use href="#i-fone"/></svg> Ligação para a farmácia</p>
+              <p class="cartao__titulo">Rosuvastatina 10 mg</p>
+              <dl class="tabela">
+                <div><dt>Tem na loja</dt><dd>Sim</dd></div>
+                <div><dt>Genérico</dt><dd>R$ 21,90</dd></div>
+                <div><dt>Referência</dt><dd>R$ 48,50</dd></div>
+              </dl>
+              <p class="cartao__nota">Abaixo do preço máximo</p>
+            </div>
+          </div>
+          <p class="nota">Exemplo com farmácia e preços fictícios.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8 · IRMÃOS -->
+  <section class="secao secao--curta" aria-labelledby="irmaos-titulo">
+    <div class="contentor">
+      <div class="irmaos rv">
+        <div class="texto">
+          <span class="economia__ic economia__ic--claro" aria-hidden="true"><svg class="ic"><use href="#i-familia"/></svg></span>
+          <h2 id="irmaos-titulo" class="titulo-3">Os irmãos combinam quem paga, sem planilha e sem cobrança chata</h2>
+          <p>No rodízio, cada mês um filho compra, na ordem que vocês definirem, e o app avisa de quem é a vez. Na divisão, um compra e o app mostra quanto cada irmão deve e a chave Pix de quem comprou.</p>
+          <p>Cada um paga pelo próprio banco e toca em “Já paguei”. O Mais Cuidado não recebe nem confere pagamento.</p>
+        </div>
+        <div class="cartao cartao--irmaos" role="img" aria-label="Exemplo: remédios de novembro comprados pela Juliana e divididos por 2; Rafael copia o Pix e marca Já paguei; em dezembro é a vez do Rafael.">
+          <div aria-hidden="true">
+            <p class="cartao__rotulo">Remédios de novembro</p>
+            <p class="cartao__titulo">Juliana comprou. Dividido por 2.</p>
+            <ul class="lista-irmaos">
+              <li><span class="avatar">J</span><span><strong>Juliana</strong> comprou</span><small>recebe a parte do irmão</small></li>
+              <li><span class="avatar avatar--b">R</span><span><strong>Rafael</strong></span><span class="mini">Copiar Pix</span><span class="mini mini--ok">Já paguei</span></li>
+            </ul>
+            <p class="cartao__rodape"><span>Rodízio</span><span>Dezembro é a vez do <strong>Rafael</strong></span></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9 · POR QUE ISSO IMPORTA -->
+  <section class="secao secao--areia" aria-labelledby="numeros-titulo">
+    <div class="contentor">
+      <header class="cabeca rv">
+        <p class="sobretitulo">Por que isso importa</p>
+        <h2 id="numeros-titulo" class="titulo-2">Muita gente envelhece sem ninguém por perto na hora do remédio</h2>
+      </header>
+      <dl class="numeros">
+        <div class="numero rv"><dt class="numero__valor numero__valor--coral"><span data-conta="40">40</span>%</dt><dd>de quem mora sozinho no Brasil tem 60 anos ou mais.<cite>PNAD Contínua, IBGE, 2025</cite></dd></div>
+        <div class="numero rv"><dt class="numero__valor"><span data-conta="34.4">34,4</span>%</dt><dd>dos idosos brasileiros estão com a pressão alta quando ela é medida em casa.<cite>ELSI-Brasil, Fiocruz, 2023-24</cite></dd></div>
+        <div class="numero rv"><dt class="numero__valor"><span data-conta="37.9">37,9</span>%</dt><dd>dos idosos com dificuldade nas tarefas do dia a dia recebem ajuda. Os outros se viram sozinhos.<cite>ELSI-Brasil, Fiocruz, 2023-24</cite></dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- 10 · PREÇO -->
+  <section class="secao" id="preco" aria-labelledby="preco-titulo">
+    <div class="contentor">
+      <header class="cabeca cabeca--centro rv">
+        <p class="sobretitulo">Preço</p>
+        <h2 id="preco-titulo" class="titulo-2">Quase tudo é de graça. As ligações são o plano pago.</h2>
+      </header>
+      <div class="planos">
+        <article class="plano rv" aria-labelledby="plano-gratis">
+          <h3 id="plano-gratis" class="plano__nome">Grátis</h3>
+          <p class="plano__preco"><strong>R$ 0</strong></p>
+          <ul class="plano__itens">
+            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Leitura da receita por IA</li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>O que sai de graça e onde pegar</li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Preço máximo pela tabela CMED</li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Divisão da conta entre irmãos</li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Lembrete no celular</li>
+          </ul>
+          <a class="botao botao--contorno" href="#lista">Entrar na lista de espera</a>
+        </article>
+        <article class="plano plano--familia rv" aria-labelledby="plano-familia">
+          <div class="plano__topo"><h3 id="plano-familia" class="plano__nome">Mais Cuidado Família</h3><span class="etiqueta">Com ligações</span></div>
+          <p class="plano__preco"><strong>R$ 29,90</strong> por mês</p>
+          <ul class="plano__itens">
+            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Tudo do plano grátis</li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Ligação quando ela não confirma</li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Ligação para a família em emergência, e de volta para ela</li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Até 15 ligações por mês, somando lembrete e aviso</li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>1 cotação de preço em 3 farmácias</li>
+          </ul>
+          <p class="plano__nota">Emergência não entra na conta. Cancelou, as ligações param e o resto continua.</p>
+          <a class="botao botao--coral" href="#lista">Entrar na lista de espera</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 11 · POR DENTRO E BASTIDORES -->
+  <section class="secao secao--escura" aria-labelledby="dentro-titulo">
+    <div class="contentor">
+      <header class="cabeca rv">
+        <p class="sobretitulo sobretitulo--claro">Por dentro</p>
+        <h2 id="dentro-titulo" class="titulo-2">A tecnologia por trás de cada ligação</h2>
+      </header>
+      <ul class="recursos">
+        <li class="rv"><svg class="ic-linha" aria-hidden="true"><use href="#i-voz"/></svg><h3>Voz em tempo real</h3><p>Conversa ao vivo, em português, em qualquer celular ou fixo.</p></li>
+        <li class="rv"><svg class="ic-linha" aria-hidden="true"><use href="#i-receita"/></svg><h3>Receita lida por IA</h3><p>A família confere cada remédio antes de salvar.</p></li>
+        <li class="rv"><svg class="ic-linha" aria-hidden="true"><use href="#i-dados"/></svg><h3>Dados oficiais</h3><p>Tabela CMED da Anvisa e lista do Farmácia Popular, do Ministério da Saúde.</p></li>
+        <li class="rv"><svg class="ic-linha" aria-hidden="true"><use href="#i-registro"/></svg><h3>Tudo registrado</h3><p>Cada ligação fica gravada e transcrita, com o que a assistente fez.</p></li>
+        <li class="rv"><svg class="ic-linha" aria-hidden="true"><use href="#i-conector"/></svg><h3>Conector para IA</h3><p>Pergunte no Claude ou no ChatGPT: “meu pai tomou o remédio da pressão hoje?”.</p></li>
+        <li class="rv"><svg class="ic-linha" aria-hidden="true"><use href="#i-cadeado"/></svg><h3>Privacidade (LGPD)</h3><p>Sem aceite, sem ligação. Gravações apagadas em 90 dias.</p></li>
+      </ul>
+
+      <div class="bastidores rv">
+        <dl class="bastidores__numeros" aria-label="As regras em números">
+          <div><dt>15 min</dt><dd>sem confirmação até a assistente ligar</dd></div>
+          <div><dt>2 ligações</dt><dd>para ela antes de chamar a família</dd></div>
+          <div><dt>10 min</dt><dd>depois de uma emergência, ela liga de volta</dd></div>
+          <div><dt>90 dias</dt><dd>e as gravações das ligações são apagadas</dd></div>
+        </dl>
+        <div class="bastidores__links">
+          <p class="bastidores__rotulo">Veja funcionando</p>
+          <ul class="links">
+            <li><a href="demo.html#receita">A receita lida e conferida <svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg></a></li>
+            <li><a href="demo.html#dia">Os dois celulares e a ligação, minuto a minuto <svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg></a></li>
+            <li><a href="demo.html#conta">A conta do mês entre irmãos <svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 12 · PERGUNTAS -->
+  <section class="secao" id="perguntas" aria-labelledby="perguntas-titulo">
+    <div class="contentor faq">
+      <div class="faq__lado rv">
+        <p class="sobretitulo">Perguntas</p>
+        <h2 id="perguntas-titulo" class="titulo-2">O que as famílias mais perguntam</h2>
+        <p>Ficou alguma dúvida? Deixe seu e-mail na <a href="#lista">lista de espera</a> e a gente avisa as novidades por lá.</p>
+      </div>
+      <div class="faq__lista rv">
+        <details class="pergunta" open>
+          <summary>Precisa ter smartphone?<span class="pergunta__ic" aria-hidden="true"><svg class="ic"><use href="#i-mais"/></svg></span></summary>
+          <p>Quem toma o remédio, não. Com smartphone, o lembrete aparece no celular e basta tocar em “Tomei”. Sem smartphone, o lembrete chega por ligação no celular ou no fixo, dentro do plano Mais Cuidado Família. Quem cuida usa o app para cadastrar a receita, acompanhar o dia e receber os avisos.</p>
+        </details>
+        <details class="pergunta">
+          <summary>Quem fala na ligação?<span class="pergunta__ic" aria-hidden="true"><svg class="ic"><use href="#i-mais"/></svg></span></summary>
+          <p>Uma assistente virtual com voz, que se apresenta assim logo na primeira frase. Ela fala “a senhora” ou “o senhor”, diz o horário por extenso e não tem pressa.</p>
+        </details>
+        <details class="pergunta">
+          <summary>E se a pessoa disser que não está bem?<span class="pergunta__ic" aria-hidden="true"><svg class="ic"><use href="#i-mais"/></svg></span></summary>
+          <p>A família recebe o aviso com as palavras de quem atendeu. Em queda, dor no peito ou falta de ar, a assistente liga na hora para o primeiro contato da família e segue para o próximo se ninguém atender. Todos recebem o aviso no celular. Depois, ela liga de volta para quem pediu ajuda.</p>
+        </details>
+        <details class="pergunta">
+          <summary>O Mais Cuidado muda o remédio ou a dose?<span class="pergunta__ic" aria-hidden="true"><svg class="ic"><use href="#i-mais"/></svg></span></summary>
+          <p>Nunca. Ele segue a receita que a família conferiu. Mudança de remédio é com o médico.</p>
+        </details>
+        <details class="pergunta">
+          <summary>Conta como tomado quando a pessoa diz só “tá bom”?<span class="pergunta__ic" aria-hidden="true"><svg class="ic"><use href="#i-mais"/></svg></span></summary>
+          <p>Não. Só conta quando a pessoa diz claramente que tomou. Na dúvida, a dose fica sem confirmar e a família vê isso no app.</p>
+        </details>
+        <details class="pergunta">
+          <summary>Serve para pai, avó, avô ou tia?<span class="pergunta__ic" aria-hidden="true"><svg class="ic"><use href="#i-mais"/></svg></span></summary>
+          <p>Sim. Serve para qualquer pessoa da família que toma remédio todo dia. No cadastro você escolhe se a assistente fala “a senhora” ou “o senhor”.</p>
+        </details>
+        <details class="pergunta">
+          <summary>O que vocês guardam?<span class="pergunta__ic" aria-hidden="true"><svg class="ic"><use href="#i-mais"/></svg></span></summary>
+          <p>O mínimo: sem CPF, sem endereço completo e sem diagnóstico. Gravações e transcrições das ligações são apagadas em 90 dias. Quem fez o cadastro baixa ou apaga tudo quando quiser.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 13 · LISTA DE ESPERA -->
+  <section class="contentor secao-cta" id="lista" aria-labelledby="lista-titulo">
+    <div class="convite rv">
+      <div class="convite__texto">
+        <p class="sobretitulo sobretitulo--claro">Lista de espera</p>
+        <h2 id="lista-titulo" class="titulo-2">Seja uma das primeiras famílias</h2>
+        <p>Deixe seu e-mail. Avisamos quando o Mais Cuidado abrir no iPhone e no Android.</p>
+        <!-- O formulário é recebido pelo lista.php, na própria hospedagem, e a lista fica em dados/lista.csv (ver README). -->
+        <form class="lista" action="lista.php" method="post" novalidate data-form data-ok="Pronto! Você está na lista. Avisamos por e-mail quando o Mais Cuidado abrir.">
+          <input type="hidden" name="acao" value="entrar">
+          <div class="lista__isco" aria-hidden="true"><label for="f-site">Não preencha</label><input id="f-site" name="botcheck" type="text" tabindex="-1" autocomplete="off"></div>
+          <label class="visual-oculto" for="f-email">E-mail</label>
+          <input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="seu@email.com" required aria-describedby="f-estado">
+          <button class="botao botao--coral" type="submit">Quero participar</button>
+          <p class="lista__estado" id="f-estado" role="status" aria-live="polite"></p>
+        </form>
+        <p class="nota nota--clara">Sem spam. Só o aviso de quando abrir. Guardamos só o e-mail: veja a <a href="privacidade.html">política de privacidade</a>.</p>
+      </div>
+      <picture class="convite__img">
+        <source type="image/avif" srcset="assets/img/filha-sorrindo-480.avif 480w, assets/img/filha-sorrindo-1440.avif 1440w" sizes="(min-width: 960px) 560px, 92vw">
+        <img src="assets/img/filha-sorrindo-480.webp" srcset="assets/img/filha-sorrindo-480.webp 480w, assets/img/filha-sorrindo-1440.webp 1440w" sizes="(min-width: 960px) 560px, 92vw" width="1440" height="704" alt="" loading="lazy" decoding="async">
+      </picture>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <div class="contentor rodape__grade">
+    <div>
+      <a class="logo" href="./" aria-label="Mais Cuidado, página inicial"><img src="assets/img/logo-maiscuidado.svg" width="718" height="80" alt="" loading="lazy"></a>
+      <p class="rodape__frase">Remédio na hora certa. Família tranquila.</p>
+    </div>
+    <nav class="rodape__nav" aria-label="Rodapé">
+      <ul>
+        <li><a href="#como">Como funciona</a></li>
+        <li><a href="demo.html">Demonstração</a></li>
+        <li><a href="#apps">Os apps</a></li>
+        <li><a href="#preco">Preço</a></li>
+        <li><a href="#perguntas">Perguntas</a></li>
+      </ul>
+      <ul>
+        <li><a href="privacidade.html">Privacidade</a></li>
+        <li><a href="privacidade.html#sair">Tirar meu e-mail da lista</a></li>
+        <li><a href="#lista">Lista de espera</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="contentor rodape__base">
+    <p>Mais Cuidado, produto em validação e ainda não comercializado. Os exemplos desta página usam pessoas e dados fictícios.</p>
+  </div>
+</footer>
+</body>
+</html>

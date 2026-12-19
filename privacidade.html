@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacidade · Mais Cuidado</title>
+<meta name="description" content="Como o site do Mais Cuidado trata o seu e-mail da lista de espera: o que guardamos, para quê, por quanto tempo e como pedir para sair.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; form-action 'self'; base-uri 'self'; object-src 'none'; require-trusted-types-for 'script'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#0b3b35">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="site.webmanifest">
+<link rel="preload" href="assets/fonts/plus-jakarta-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<script src="js/script.js" defer></script>
+</head>
+<body>
+<a class="salto" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="topo">
+  <div class="contentor topo__barra">
+    <a class="logo" href="./" aria-label="Mais Cuidado, página inicial"><img src="assets/img/logo-maiscuidado.svg" width="718" height="80" alt=""></a>
+    <nav class="nav" aria-label="Principal">
+      <ul>
+        <li><a href="./#como">Como funciona</a></li>
+        <li><a href="demo.html">Demonstração</a></li>
+        <li><a href="./#preco">Preço</a></li>
+        <li><a href="./#perguntas">Perguntas</a></li>
+      </ul>
+    </nav>
+    <a class="botao botao--coral botao--pequeno" href="./#lista">Quero participar</a>
+  </div>
+</header>
+
+<main id="conteudo">
+  <article class="contentor secao texto-legal" aria-labelledby="priv-titulo">
+    <p class="sobretitulo">Privacidade</p>
+    <h1 id="priv-titulo" class="titulo-2">Seu e-mail, e só ele</h1>
+    <p class="texto-legal__abre">Este site guarda uma única informação sua: o e-mail que você deixa na lista de espera. Aqui está o que fazemos com ele, em linguagem simples, como pede a Lei Geral de Proteção de Dados (LGPD, Lei n.º 13.709/2018).</p>
+    <p class="nota">Atualizada em 17 de dezembro de 2026.</p>
+
+    <h2>Quem somos</h2>
+    <p>O Mais Cuidado é um projeto em validação, ainda não comercializado. Este site apresenta a ideia e recebe a lista de espera. Os exemplos da página (Dona Cida, Juliana, Rafael, receitas e horários) são de pessoas e dados fictícios.</p>
+
+    <h2>O que guardamos</h2>
+    <ul>
+      <li>O <strong>e-mail</strong> que você digita na lista de espera.</li>
+      <li>A <strong>data e a hora</strong> em que ele chegou.</li>
+    </ul>
+    <p>Só isso. O site não pede nome, CPF, telefone, endereço nem nenhuma informação de saúde. Também não usa cookies, ferramentas de análise, anúncios ou rastreadores, e não carrega nada de fora: fontes, imagens e scripts vêm do próprio site.</p>
+
+    <h2>Para quê</h2>
+    <p>Para avisar você por e-mail quando o Mais Cuidado abrir no iPhone e no Android. Não mandamos propaganda de outras empresas e não usamos o e-mail para mais nada. A base legal é o seu consentimento (art. 7.º, inciso I, da LGPD), que você dá ao enviar o formulário e pode retirar quando quiser.</p>
+
+    <h2>Onde fica e quem vê</h2>
+    <p>A lista fica num arquivo no servidor que hospeda este site, numa pasta fechada para a internet. Só quem cuida do projeto tem acesso. Não vendemos, não alugamos e não compartilhamos o seu e-mail com ninguém.</p>
+
+    <h2>Por quanto tempo</h2>
+    <p>Até você pedir para sair ou até o aviso de abertura ser enviado. Se o projeto for encerrado, a lista é apagada.</p>
+
+    <h2>Seus direitos</h2>
+    <p>Você pode confirmar se o seu e-mail está na lista, corrigir, pedir a exclusão e retirar o consentimento a qualquer momento. Para sair da lista, use o formulário abaixo: o e-mail é apagado na hora. Para corrigir, apague o antigo aqui e cadastre o novo na <a href="./#lista">lista de espera</a>.</p>
+
+    <h2>Sobre saúde</h2>
+    <p>O Mais Cuidado não é um serviço médico. Não faz diagnóstico, não recomenda tratamento e não muda dose. As informações deste site não substituem um profissional de saúde. Em emergência, ligue para o SAMU, 192.</p>
+
+    <h2>Quando o app abrir</h2>
+    <p>O aplicativo vai tratar outros dados, como a receita e o registro das ligações, e terá uma política própria, publicada antes de qualquer cadastro.</p>
+  </article>
+
+  <section class="contentor secao-cta" id="sair" aria-labelledby="sair-titulo">
+    <div class="convite convite--simples">
+      <div class="convite__texto">
+        <p class="sobretitulo sobretitulo--claro">Sair da lista</p>
+        <h2 id="sair-titulo" class="titulo-2">Tirar meu e-mail da lista de espera</h2>
+        <p>Digite o e-mail que você cadastrou. Ele é apagado na hora e você não recebe mais nada.</p>
+        <form class="lista" action="lista.php" method="post" novalidate data-form data-ok="Pronto. Se esse e-mail estava na lista, ele já foi apagado.">
+          <input type="hidden" name="acao" value="sair">
+          <div class="lista__isco" aria-hidden="true"><label for="s-site">Não preencha</label><input id="s-site" name="botcheck" type="text" tabindex="-1" autocomplete="off"></div>
+          <label class="visual-oculto" for="s-email">E-mail</label>
+          <input id="s-email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="seu@email.com" required aria-describedby="s-estado">
+          <button class="botao botao--coral" type="submit">Apagar meu e-mail</button>
+          <p class="lista__estado" id="s-estado" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <div class="contentor rodape__grade">
+    <div>
+      <a class="logo" href="./" aria-label="Mais Cuidado, página inicial"><img src="assets/img/logo-maiscuidado.svg" width="718" height="80" alt="" loading="lazy"></a>
+      <p class="rodape__frase">Remédio na hora certa. Família tranquila.</p>
+    </div>
+    <nav class="rodape__nav" aria-label="Rodapé">
+      <ul>
+        <li><a href="./#como">Como funciona</a></li>
+        <li><a href="demo.html">Demonstração</a></li>
+        <li><a href="./#preco">Preço</a></li>
+        <li><a href="./#perguntas">Perguntas</a></li>
+      </ul>
+      <ul>
+        <li><a href="privacidade.html" aria-current="page">Privacidade</a></li>
+        <li><a href="#sair">Tirar meu e-mail da lista</a></li>
+        <li><a href="./#lista">Lista de espera</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="contentor rodape__base">
+    <p>Mais Cuidado, produto em validação e ainda não comercializado. Os exemplos deste site usam pessoas e dados fictícios.</p>
+  </div>
+</footer>
+</body>
+</html>

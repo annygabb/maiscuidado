@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Demonstração · Mais Cuidado</title>
+<meta name="description" content="Experimente o Mais Cuidado: leia uma receita de exemplo, acompanhe um dia com lembrete, ligação e aviso para a família, e divida a conta dos remédios entre irmãos. Tudo com dados fictícios.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; form-action 'self'; base-uri 'self'; object-src 'none'; require-trusted-types-for 'script'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#0b3b35">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="site.webmanifest">
+<link rel="preload" href="assets/fonts/plus-jakarta-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/demo.css">
+<script src="js/script.js" defer></script>
+<script src="js/demo.js" defer></script>
+</head>
+<body>
+<svg class="sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-fone" viewBox="0 0 24 24"><path d="M6.5 3.5h3l1.5 4-2 1.5a11 11 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2 2A16 16 0 0 1 4.5 5.5a2 2 0 0 1 2-2z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+  <symbol id="i-sino" viewBox="0 0 24 24"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15zM10 20a2 2 0 0 0 4 0" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+  <symbol id="i-seta" viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-mais" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-voz" viewBox="0 0 24 24"><path d="M4 10v4M8 7v10M12 4v16M16 7v10M20 10v4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+  <symbol id="i-receita" viewBox="0 0 24 24"><path d="M6 3h9l3 3v15H6zM9 9h6M9 13h6M9 17h3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+  <symbol id="i-camera" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></g></symbol>
+  <symbol id="i-familia" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="8" cy="8" r="3"/><circle cx="17" cy="9.5" r="2.5"/><path d="M2.5 20a5.5 5.5 0 0 1 11 0M13.5 20a4 4 0 0 1 8 0"/></g></symbol>
+  <symbol id="i-dados" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v12c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12c0 1.7 3.1 3 7 3s7-1.3 7-3"/></g></symbol>
+  <symbol id="i-registro" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g></symbol>
+  <symbol id="i-app" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></g></symbol>
+  <symbol id="i-conector" viewBox="0 0 24 24"><path d="M9 7V3M15 7V3M6 7h12v4a6 6 0 0 1-12 0zM12 17v4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-cadeado" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></g></symbol>
+  <symbol id="i-alerta" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 2.5 20h19z"/><path d="M12 10v4M12 17h.01"/></g></symbol>
+  <symbol id="i-moeda" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M15 9.5c-.5-1-1.6-1.5-3-1.5-1.7 0-3 .9-3 2.1 0 2.9 6 1.5 6 4.3 0 1.2-1.3 2.1-3 2.1-1.4 0-2.6-.6-3.1-1.6M12 6.5V8M12 16.5V18"/></g></symbol>
+</svg>
+
+<a class="salto" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="topo">
+  <div class="contentor topo__barra">
+    <a class="logo" href="./" aria-label="Mais Cuidado, página inicial"><img src="assets/img/logo-maiscuidado.svg" width="718" height="80" alt=""></a>
+    <nav class="nav" aria-label="Principal">
+      <ul>
+        <li><a href="./#como">Como funciona</a></li>
+        <li><a href="demo.html" aria-current="page">Demonstração</a></li>
+        <li><a href="./#preco">Preço</a></li>
+        <li><a href="./#perguntas">Perguntas</a></li>
+      </ul>
+    </nav>
+    <a class="botao botao--coral botao--pequeno" href="./#lista">Quero participar</a>
+  </div>
+</header>
+
+<main id="conteudo">
+  <section class="contentor demo-abre" aria-labelledby="demo-titulo">
+    <p class="sobretitulo">Demonstração</p>
+    <h1 id="demo-titulo" class="titulo-1">Veja o Mais Cuidado <em>funcionando</em></h1>
+    <p class="demo-abre__texto">Três partes, para mexer à vontade: a receita, um dia da Dona Cida e a conta do mês entre os irmãos. Tudo roda aqui no seu navegador. Nada é enviado e nenhuma ligação de verdade é feita.</p>
+    <p class="demo-aviso"><svg class="ic" aria-hidden="true"><use href="#i-alerta"/></svg><span><strong>Pessoas, receita e preços são fictícios.</strong> O Mais Cuidado não substitui médico, farmacêutico ou enfermeiro e não muda dose nem tratamento. Em emergência, ligue para o SAMU, 192.</span></p>
+    <ol class="demo-passos" aria-label="Partes da demonstração">
+      <li><a href="#receita"><span>1</span>A receita</a></li>
+      <li><a href="#dia"><span>2</span>O dia da Dona Cida</a></li>
+      <li><a href="#conta"><span>3</span>A conta do mês</a></li>
+    </ol>
+  </section>
+
+  <!-- 1 · RECEITA -->
+  <section class="secao secao--areia" id="receita" aria-labelledby="receita-titulo">
+    <div class="contentor">
+      <header class="cabeca">
+        <p class="sobretitulo">Parte 1</p>
+        <h2 id="receita-titulo" class="titulo-2">A receita vira lista de remédios</h2>
+        <p>No app, você fotografa a receita e a IA lê cada remédio, a dose e os horários. Aqui a leitura é simulada, com uma receita de exemplo. O que ficar ilegível volta marcado para você conferir, e só entra no dia depois disso.</p>
+      </header>
+
+      <div class="receita-grade">
+        <div class="receita-papel">
+          <p class="receita-papel__topo">Receituário · exemplo fictício</p>
+          <p class="receita-papel__paciente">Paciente: Dona Cida (fictícia)</p>
+          <ol class="receita-papel__itens">
+            <li>Losartana 50 mg <span>1 comprimido às 8h e às 20h</span></li>
+            <li>Metformina 850 mg <span>1 comprimido no café e no jantar</span></li>
+            <li>Rosuvastatina <span class="borrado">1? mg</span> <span>1 comprimido à noite</span></li>
+          </ol>
+          <button class="botao botao--verde" type="button" id="ler-receita"><svg class="ic" aria-hidden="true"><use href="#i-camera"/></svg>Ler a receita com IA (simulado)</button>
+          <p class="demo-estado" id="ler-estado" role="status" aria-live="polite"></p>
+        </div>
+
+        <div class="cartao-demo">
+          <h3 class="cartao-demo__titulo">Remédios da Dona Cida</h3>
+          <ul class="remedios" id="remedios" aria-live="polite"></ul>
+
+          <form class="form-remedio" id="form-remedio" novalidate>
+            <fieldset>
+              <legend>Cadastrar outro remédio</legend>
+              <div class="form-remedio__linha">
+                <label>Nome<input name="nome" type="text" maxlength="40" autocomplete="off" placeholder="Ex.: Captopril" required></label>
+                <label>Dose<input name="dose" type="text" maxlength="20" autocomplete="off" placeholder="Ex.: 25 mg"></label>
+              </div>
+              <p class="form-remedio__rotulo" id="horas-rotulo">Horários</p>
+              <div class="horas" role="group" aria-labelledby="horas-rotulo">
+              <label class="hora-opcao"><input type="checkbox" name="horario" value="360"><span>6h</span></label>
+              <label class="hora-opcao"><input type="checkbox" name="horario" value="480"><span>8h</span></label>
+              <label class="hora-opcao"><input type="checkbox" name="horario" value="600"><span>10h</span></label>
+              <label class="hora-opcao"><input type="checkbox" name="horario" value="720"><span>12h</span></label>
+              <label class="hora-opcao"><input type="checkbox" name="horario" value="840"><span>14h</span></label>
+              <label class="hora-opcao"><input type="checkbox" name="horario" value="960"><span>16h</span></label>
+              <label class="hora-opcao"><input type="checkbox" name="horario" value="1080"><span>18h</span></label>
+              <label class="hora-opcao"><input type="checkbox" name="horario" value="1200"><span>20h</span></label>
+              <label class="hora-opcao"><input type="checkbox" name="horario" value="1320"><span>22h</span></label>
+              </div>
+              <button class="botao botao--contorno botao--pequeno" type="submit"><svg class="ic" aria-hidden="true"><use href="#i-mais"/></svg>Adicionar</button>
+              <p class="demo-estado" id="form-estado" role="status" aria-live="polite"></p>
+            </fieldset>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2 · O DIA -->
+  <section class="secao" id="dia" aria-labelledby="dia-titulo">
+    <div class="contentor">
+      <header class="cabeca">
+        <p class="sobretitulo">Parte 2</p>
+        <h2 id="dia-titulo" class="titulo-2">Um dia da Dona Cida, minuto a minuto</h2>
+        <p>O relógio é de mentira. Avance o tempo e veja o que acontece: toque em “Tomei” no celular dela, ou deixe passar 15 minutos para ver a ligação. Na ligação, você escolhe o que ela responde.</p>
+      </header>
+
+      <div class="painel-relogio">
+        <p class="relogio"><span class="visual-oculto">Hora na demonstração: </span><span id="relogio">7:50</span></p>
+        <div class="painel-relogio__botoes">
+          <button class="botao botao--verde botao--pequeno" type="button" id="b-tocar">▶ Começar o dia</button>
+          <button class="botao botao--contorno botao--pequeno" type="button" id="b-15">+15 min</button>
+          <button class="botao botao--contorno botao--pequeno" type="button" id="b-proximo">Até o próximo acontecimento</button>
+          <button class="botao botao--contorno botao--pequeno" type="button" id="b-recomecar">Recomeçar o dia</button>
+        </div>
+        <p class="painel-relogio__nota" id="dia-nota" role="status" aria-live="polite"></p>
+      </div>
+
+      <div class="palco-dia">
+        <section class="lado" aria-labelledby="cel-cida-titulo">
+          <h3 class="lado__titulo" id="cel-cida-titulo">Celular da Dona Cida</h3>
+          <div class="celular celular--idoso celular--vivo"><div class="celular__tela" id="tela-cida"></div></div>
+        </section>
+
+        <section class="lado lado--ligacao" aria-labelledby="ligacao-titulo">
+          <h3 class="lado__titulo" id="ligacao-titulo">Ligação da assistente</h3>
+          <div class="ligacao" id="ligacao"></div>
+        </section>
+
+        <section class="lado" aria-labelledby="cel-familia-titulo">
+          <h3 class="lado__titulo" id="cel-familia-titulo">Celular da filha</h3>
+          <div class="celular celular--vivo"><div class="celular__tela" id="tela-familia"></div></div>
+        </section>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 · A CONTA -->
+  <section class="secao secao--menta" id="conta" aria-labelledby="conta-titulo">
+    <div class="contentor">
+      <header class="cabeca">
+        <p class="sobretitulo">Parte 3</p>
+        <h2 id="conta-titulo" class="titulo-2">A conta do mês, sem planilha</h2>
+        <p>O que sai de graça no Farmácia Popular, quanto custa o resto e quanto cada irmão paga. Os preços são inventados: no app, o preço máximo vem da tabela CMED da Anvisa.</p>
+      </header>
+
+      <div class="conta-grade">
+        <div class="cartao-demo">
+          <h3 class="cartao-demo__titulo">Remédios do mês</h3>
+          <div class="tabela-rolagem">
+            <table class="tabela-conta">
+              <caption class="visual-oculto">Custo dos remédios no mês</caption>
+              <thead><tr><th scope="col">Remédio</th><th scope="col">Caixas</th><th scope="col">Preço da caixa</th><th scope="col">No mês</th></tr></thead>
+              <tbody id="conta-linhas"></tbody>
+              <tfoot><tr><th scope="row" colspan="3">Total do mês</th><td id="conta-total">R$ 0,00</td></tr></tfoot>
+            </table>
+          </div>
+          <p class="nota">Conta de exemplo: caixa com 30 comprimidos. A lista do que é grátis também é um exemplo. A lista oficial está no site do Ministério da Saúde.</p>
+        </div>
+
+        <div class="cartao-demo">
+          <h3 class="cartao-demo__titulo">Os irmãos</h3>
+          <ul class="irmaos-lista" id="irmaos"></ul>
+          <form class="irmao-form" id="form-irmao" novalidate>
+            <label class="visual-oculto" for="irmao-nome">Nome do irmão ou irmã</label>
+            <input id="irmao-nome" type="text" maxlength="24" autocomplete="off" placeholder="Nome do irmão ou irmã">
+            <button class="botao botao--contorno botao--pequeno" type="submit">Adicionar</button>
+          </form>
+
+          <fieldset class="modo">
+            <legend>Como vocês combinam</legend>
+            <label><input type="radio" name="modo" value="dividir" checked> Dividir: um compra e os outros pagam a parte</label>
+            <label><input type="radio" name="modo" value="rodizio"> Rodízio: cada mês um compra</label>
+          </fieldset>
+          <label class="quem" id="quem-rotulo">Quem comprou este mês <select id="quem"></select></label>
+
+          <div class="resultado" id="resultado" aria-live="polite"></div>
+          <p class="nota">O Mais Cuidado não recebe nem confere pagamento. Cada um paga pelo próprio banco.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contentor secao-cta" aria-labelledby="fim-titulo">
+    <div class="convite convite--simples">
+      <div class="convite__texto">
+        <p class="sobretitulo sobretitulo--claro">Gostou?</p>
+        <h2 id="fim-titulo" class="titulo-2">Entre na lista de espera</h2>
+        <p>Avisamos por e-mail quando o Mais Cuidado abrir no iPhone e no Android.</p>
+        <p class="demo-fim"><a class="botao botao--coral" href="./#lista">Quero participar</a></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <div class="contentor rodape__grade">
+    <div>
+      <a class="logo" href="./" aria-label="Mais Cuidado, página inicial"><img src="assets/img/logo-maiscuidado.svg" width="718" height="80" alt="" loading="lazy"></a>
+      <p class="rodape__frase">Remédio na hora certa. Família tranquila.</p>
+    </div>
+    <nav class="rodape__nav" aria-label="Rodapé">
+      <ul>
+        <li><a href="./#como">Como funciona</a></li>
+        <li><a href="demo.html" aria-current="page">Demonstração</a></li>
+        <li><a href="./#preco">Preço</a></li>
+        <li><a href="./#perguntas">Perguntas</a></li>
+      </ul>
+      <ul>
+        <li><a href="privacidade.html">Privacidade</a></li>
+        <li><a href="privacidade.html#sair">Tirar meu e-mail da lista</a></li>
+        <li><a href="./#lista">Lista de espera</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="contentor rodape__base">
+    <p>Mais Cuidado, produto em validação e ainda não comercializado. Esta demonstração usa pessoas, receitas e preços fictícios e não substitui um profissional de saúde.</p>
+  </div>
+</footer>
+</body>
+</html>

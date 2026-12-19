@@ -1,0 +1,9 @@
+# Mais Cuidado
+
+> Agente de IA que cuida do remédio do idoso junto com a família, em São Paulo. Lê a receita (até manuscrita), mostra o que sai de graça (Farmácia Popular, REMUME-SP, Alto Custo), pesquisa preço nas farmácias por ligação, lembra na hora e liga se a pessoa esquecer. Avisa a família quando não há confirmação ou em emergência. Não faz diagnóstico, não recomenda tratamento e não muda dose.
+
+- Produto em validação, ainda não comercializado. [Lista de espera](/#lista)
+- Plano grátis: ler receita, ver o que sai de graça, preço máximo (CMED), dividir a conta entre irmãos, lembrete no celular.
+- Plano Mais Cuidado Família (R$ 29,90 por mês): ligações de lembrete, de emergência para a família e para farmácias.
+- [Política de privacidade](/privacidade.html)
+- [Demonstração interativa, com dados fictícios: receita, um dia com lembrete e ligação, e a conta entre irmãos](/demo.html)

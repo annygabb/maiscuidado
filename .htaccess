@@ -1,0 +1,64 @@
+# Mais Cuidado · .htaccess para a HostGator (Apache)
+# Vai na mesma pasta do index.html (normalmente public_html).
+# Cada bloco só é usado se o módulo existir no servidor, então nada aqui derruba o site.
+
+Options -Indexes
+DirectoryIndex index.html
+AddDefaultCharset utf-8
+
+# Tipos de arquivo que alguns servidores ainda não conhecem
+<IfModule mod_mime.c>
+  AddType image/avif .avif
+  AddType image/webp .webp
+  AddType font/woff2 .woff2
+  AddType application/manifest+json .webmanifest
+  AddType text/plain .txt .md
+</IfModule>
+
+# HTTPS: DESLIGADO por enquanto, para o site abrir mesmo sem certificado.
+# Quando https://seu-endereco abrir com o cadeado, apague o "# " do começo das 5 linhas abaixo
+# para mandar quem chega por http direto para https.
+# <IfModule mod_rewrite.c>
+#   RewriteEngine On
+#   RewriteCond %{HTTPS} !=on
+#   RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+# </IfModule>
+
+# Arquivos internos que não são para o público
+<FilesMatch "(^\.|\.(md|csv|log|ini|sh)$)">
+  <IfModule mod_authz_core.c>
+    Require all denied
+  </IfModule>
+  <IfModule !mod_authz_core.c>
+    Order allow,deny
+    Deny from all
+  </IfModule>
+</FilesMatch>
+# O llms.txt e o robots.txt continuam públicos (são .txt, não entram na regra acima).
+
+# Compressão de texto
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css text/plain application/javascript text/javascript application/json image/svg+xml application/manifest+json
+</IfModule>
+
+# Cache: HTML sempre revalidado; imagens, fonte, CSS e JS por 1 ano.
+# Ao trocar uma imagem, CSS ou JS, mude o nome do arquivo (ex.: style.v2.css) para os navegadores buscarem o novo.
+<IfModule mod_headers.c>
+  <FilesMatch "\.(html|php)$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+  <FilesMatch "\.(avif|webp|svg|woff2|css|js)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+</IfModule>
+
+# Cabeçalhos de segurança
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+  Header always set X-Frame-Options "DENY"
+  Header always set Content-Security-Policy "default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; form-action 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; require-trusted-types-for 'script'"
+  # HSTS só quando a página veio por HTTPS. Sem "preload", para não prender um domínio que ainda pode mudar.
+  Header always set Strict-Transport-Security "max-age=31536000" env=HTTPS
+</IfModule>
