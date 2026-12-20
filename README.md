@@ -10,6 +10,12 @@
 > ⚠️ Todas as pessoas, receitas, remédios, preços e chaves Pix deste projeto são **fictícios**.
 > O Mais Cuidado **não substitui um profissional de saúde**. Em emergência, ligue para o SAMU (192).
 
+## Acesso e versão entregue
+
+- **Site no ar (HostGator):** https://annygabriellygoncalv1797010220182.2520032.meusitehostgator.com.br/maiscuidado/
+- **Código-fonte:** https://github.com/annygabb/maiscuidado
+- **Versão entregue:** branch `versao-entregue`: https://github.com/annygabb/maiscuidado/tree/versao-entregue. Ela aponta para o último commit de 20/12/2026, cujo link completo está no e-mail de submissão, e não recebe mais nenhum commit. O site na HostGator corresponde a essa versão.
+
 ## O problema
 
 No Brasil, 40% de quem mora sozinho tem 60 anos ou mais (fonte F1). Muitos idosos tomam vários remédios por dia, em horários diferentes, e 34,4% deles estão com a pressão alta quando ela é medida em casa (fonte F2). Esquecer uma dose, ou tomar duas vezes, é comum e pode ser grave. E, entre os idosos com dificuldade nas tarefas do dia a dia, só 37,9% recebem ajuda (fonte F3).
