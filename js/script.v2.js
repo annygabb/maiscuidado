@@ -65,47 +65,4 @@
   perguntas.forEach((d) => d.addEventListener('toggle', () => {
     if (d.open) perguntas.forEach((o) => { if (o !== d) o.open = false; });
   }));
-
-  /* 5 · Lista de espera: valida e envia sem sair da página. */
-  for (const form of $$('[data-form]')) {
-    const email = $('input[type="email"]', form);
-    const estado = $('.lista__estado', form);
-    const botao = $('button[type="submit"]', form);
-    const avisa = (texto, erro = false) => {
-      estado.textContent = texto;
-      estado.classList.toggle('is-erro', erro);
-    };
-
-    email.addEventListener('input', () => {
-      if (email.getAttribute('aria-invalid') === 'true' && email.checkValidity()) {
-        email.setAttribute('aria-invalid', 'false');
-        avisa('');
-      }
-    });
-
-    form.addEventListener('submit', async (e) => {
-      e.preventDefault();
-      if (!email.checkValidity()) {
-        email.setAttribute('aria-invalid', 'true');
-        avisa('Escreva um e-mail válido, por exemplo nome@email.com.', true);
-        email.focus();
-        return;
-      }
-      if ($('[name="botcheck"]', form).value) return; // isco para robôs
-
-      botao.disabled = true;
-      avisa('Enviando…');
-      try {
-        const r = await fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } });
-        const d = await r.json().catch(() => ({}));
-        if (!r.ok || d.success === false) throw new Error(d.message || '');
-        form.reset();
-        avisa(form.dataset.ok || 'Pronto!');
-      } catch (erro) {
-        avisa((erro && erro.message) || 'Não deu para enviar agora. Tente de novo em alguns minutos.', true);
-      } finally {
-        botao.disabled = false;
-      }
-    });
-  }
 })();

@@ -426,3 +426,8 @@ cite { font-style: normal; }
 .convite--simples .convite__texto { max-width: 760px; }
 @media (min-width: 960px) { .convite--simples { grid-template-columns: 1fr; } }
 .convite .nota a { color: var(--branco); }
+
+/* 25 · ITENS EM VALIDAÇÃO (ainda não existem, estão no planejamento) */
+.planejado { display: inline-block; margin: 0 4px; padding: 2px 10px; border: 1px dashed var(--coral-texto); border-radius: 999px; color: var(--coral-texto); font-size: .75rem; font-weight: 700; letter-spacing: .02em; text-transform: uppercase; vertical-align: middle; white-space: nowrap; }
+.planejado--claro { border-color: var(--coral); color: var(--coral); }
+.numero cite a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }

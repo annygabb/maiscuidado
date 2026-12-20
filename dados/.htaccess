@@ -1,8 +1,0 @@
-# Pasta da lista de espera. Ninguém abre nada daqui pela internet.
-<IfModule mod_authz_core.c>
-  Require all denied
-</IfModule>
-<IfModule !mod_authz_core.c>
-  Order allow,deny
-  Deny from all
-</IfModule>

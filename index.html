@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mais Cuidado: lembrete de remédio para idosos, com ligação e aviso para a família</title>
-<meta name="description" content="O Mais Cuidado lembra seus pais e avós de tomar o remédio, liga quando eles não confirmam e avisa a família se algo não vai bem. Lê a receita, mostra o que sai de graça e acha o melhor preço.">
+<meta name="description" content="O Mais Cuidado lembra seus pais e avós de tomar o remédio, liga quando eles não confirmam e avisa a família se algo não vai bem. Lê a receita e mostra o que sai de graça. Projeto em validação, com demonstração.">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; form-action 'self'; base-uri 'self'; object-src 'none'; require-trusted-types-for 'script'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
@@ -15,7 +15,7 @@
 <meta property="og:site_name" content="Mais Cuidado">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:title" content="Mais Cuidado: remédio na hora certa, família tranquila">
-<meta property="og:description" content="Lembrete no celular, ligação quando a pessoa não confirma e aviso para os filhos. Lê a receita, mostra o que sai de graça e acha o melhor preço.">
+<meta property="og:description" content="Lembrete no celular, ligação quando a pessoa não confirma e aviso para os filhos. Lê a receita e mostra o que sai de graça. Projeto em validação, com demonstração.">
 <meta property="og:image" content="assets/img/abraco-896.webp">
 <meta property="og:image:width" content="896">
 <meta property="og:image:height" content="1088">
@@ -26,8 +26,8 @@
 <link rel="manifest" href="site.webmanifest">
 <link rel="preload" href="assets/fonts/plus-jakarta-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" as="image" type="image/avif" imagesrcset="assets/img/abraco-480.avif 480w, assets/img/abraco-896.avif 896w" imagesizes="(min-width: 960px) 440px, 86vw" fetchpriority="high">
-<link rel="stylesheet" href="css/style.css">
-<script src="js/script.js" defer></script>
+<link rel="stylesheet" href="css/style.v2.css">
+<script src="js/script.v2.js" defer></script>
 
 <script type="application/ld+json">
 {
@@ -46,7 +46,7 @@
       "applicationCategory": "HealthApplication",
       "operatingSystem": "iOS, Android, Web",
       "inLanguage": "pt-BR",
-      "description": "Agente de IA que cuida do remédio do idoso junto com a família: lê a receita, mostra o que sai de graça, pesquisa preço nas farmácias, lembra na hora e liga se a pessoa esquecer.",
+      "description": "Projeto em validação de um agente de IA que cuida do remédio do idoso junto com a família: lê a receita, mostra o que sai de graça, lembra na hora e liga se a pessoa esquecer. A cotação de preço nas farmácias e o conector para IA estão no planejamento.",
       "publisher": {"@id": "#org"},
       "offers": [
         {"@type": "Offer", "name": "Grátis", "price": "0", "priceCurrency": "BRL"},
@@ -103,7 +103,7 @@
         <li><a href="#perguntas">Perguntas</a></li>
       </ul>
     </nav>
-    <a class="botao botao--coral botao--pequeno" href="#lista">Quero participar</a>
+    <a class="botao botao--coral botao--pequeno" href="demo.html">Ver a demonstração</a>
   </div>
 </header>
 
@@ -113,12 +113,12 @@
   <section class="heroi" aria-labelledby="heroi-titulo">
     <div class="contentor heroi__grade">
       <div class="heroi__texto">
-        <p class="selo-topo"><span class="ponto" aria-hidden="true"></span>Em breve no iPhone e no Android · lista de espera aberta</p>
+        <p class="selo-topo"><span class="ponto" aria-hidden="true"></span>Projeto em validação · demonstração aberta</p>
         <h1 id="heroi-titulo" class="titulo-1">Remédio na hora certa. <em>Família tranquila.</em></h1>
         <p class="heroi__entrada">O Mais Cuidado lembra seus pais e avós de tomar o remédio. Se não houver confirmação, a gente liga, pergunta como a pessoa está e se já tomou. Se algo não vai bem, você e seus irmãos ficam sabendo na hora.</p>
         <div class="acoes">
-          <a class="botao botao--verde" href="#lista">Entrar na lista de espera</a>
-          <a class="botao botao--contorno" href="demo.html">Ver a demonstração</a>
+          <a class="botao botao--verde" href="demo.html">Ver a demonstração</a>
+          <a class="botao botao--contorno" href="#como">Como funciona</a>
         </div>
         <ul class="heroi__garantias">
           <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Funciona em celular ou telefone fixo</li>
@@ -350,7 +350,7 @@
         <article class="economia__bloco rv" aria-labelledby="melhor-titulo">
           <span class="economia__ic" aria-hidden="true"><svg class="ic"><use href="#i-moeda"/></svg></span>
           <h3 id="melhor-titulo">O que não é, pelo melhor preço</h3>
-          <p>O app mostra o preço máximo que a farmácia pode cobrar, pela tabela oficial CMED. E a assistente liga para as farmácias perto da casa, pergunta se tem o genérico e quanto custa cada caixa.</p>
+          <p>O app mostra o preço máximo que a farmácia pode cobrar, pela tabela oficial CMED. <span class="planejado">Em validação · no planejamento</span> A próxima etapa é a assistente ligar para as farmácias perto da casa, perguntar se tem o genérico e quanto custa cada caixa.</p>
           <div class="cartao cartao--farmacia" role="img" aria-label="Resultado da ligação para a farmácia: Rosuvastatina 10 mg tem na loja; genérico R$ 21,90; referência R$ 48,50; o genérico está abaixo do preço máximo.">
             <div aria-hidden="true">
               <p class="cartao__rotulo"><svg class="ic"><use href="#i-fone"/></svg> Ligação para a farmácia</p>
@@ -363,7 +363,7 @@
               <p class="cartao__nota">Abaixo do preço máximo</p>
             </div>
           </div>
-          <p class="nota">Exemplo com farmácia e preços fictícios.</p>
+          <p class="nota">Exemplo com farmácia e preços fictícios. A cotação por ligação ainda não existe: está no planejamento.</p>
         </article>
       </div>
     </div>
@@ -402,9 +402,9 @@
         <h2 id="numeros-titulo" class="titulo-2">Muita gente envelhece sem ninguém por perto na hora do remédio</h2>
       </header>
       <dl class="numeros">
-        <div class="numero rv"><dt class="numero__valor numero__valor--coral"><span data-conta="40">40</span>%</dt><dd>de quem mora sozinho no Brasil tem 60 anos ou mais.<cite>PNAD Contínua, IBGE, 2025</cite></dd></div>
-        <div class="numero rv"><dt class="numero__valor"><span data-conta="34.4">34,4</span>%</dt><dd>dos idosos brasileiros estão com a pressão alta quando ela é medida em casa.<cite>ELSI-Brasil, Fiocruz, 2023-24</cite></dd></div>
-        <div class="numero rv"><dt class="numero__valor"><span data-conta="37.9">37,9</span>%</dt><dd>dos idosos com dificuldade nas tarefas do dia a dia recebem ajuda. Os outros se viram sozinhos.<cite>ELSI-Brasil, Fiocruz, 2023-24</cite></dd></div>
+        <div class="numero rv"><dt class="numero__valor numero__valor--coral"><span data-conta="40">40</span>%</dt><dd>de quem mora sozinho no Brasil tem 60 anos ou mais.<cite><a href="https://agenciabrasil.ebc.com.br/geral/noticia/2025-08/proporcao-de-brasileiros-que-moram-sozinhos-cresce-52-em-12-anos" rel="noopener">PNAD Contínua 2024, IBGE (divulgada em 2025)</a></cite></dd></div>
+        <div class="numero rv"><dt class="numero__valor"><span data-conta="34.4">34,4</span>%</dt><dd>dos idosos brasileiros estão com a pressão alta quando ela é medida em casa.<cite><a href="https://agenciabrasil.ebc.com.br/saude/noticia/2026-05/fiocruz-apresenta-pesquisa-abrangente-sobre-saude-dos-idosos-no-pais" rel="noopener">ELSI-Brasil, Fiocruz e UFMG, 2023-24</a></cite></dd></div>
+        <div class="numero rv"><dt class="numero__valor"><span data-conta="37.9">37,9</span>%</dt><dd>dos idosos com dificuldade nas tarefas do dia a dia recebem ajuda. Os outros se viram sozinhos.<cite><a href="https://agenciabrasil.ebc.com.br/saude/noticia/2026-05/fiocruz-apresenta-pesquisa-abrangente-sobre-saude-dos-idosos-no-pais" rel="noopener">ELSI-Brasil, Fiocruz e UFMG, 2023-24</a></cite></dd></div>
       </dl>
     </div>
   </section>
@@ -427,7 +427,7 @@
             <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Divisão da conta entre irmãos</li>
             <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Lembrete no celular</li>
           </ul>
-          <a class="botao botao--contorno" href="#lista">Entrar na lista de espera</a>
+          <a class="botao botao--contorno" href="demo.html">Ver a demonstração</a>
         </article>
         <article class="plano plano--familia rv" aria-labelledby="plano-familia">
           <div class="plano__topo"><h3 id="plano-familia" class="plano__nome">Mais Cuidado Família</h3><span class="etiqueta">Com ligações</span></div>
@@ -437,10 +437,10 @@
             <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Ligação quando ela não confirma</li>
             <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Ligação para a família em emergência, e de volta para ela</li>
             <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Até 15 ligações por mês, somando lembrete e aviso</li>
-            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>1 cotação de preço em 3 farmácias</li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span>1 cotação de preço em 3 farmácias <span class="planejado planejado--claro">no planejamento</span></span></li>
           </ul>
-          <p class="plano__nota">Emergência não entra na conta. Cancelou, as ligações param e o resto continua.</p>
-          <a class="botao botao--coral" href="#lista">Entrar na lista de espera</a>
+          <p class="plano__nota">Emergência não entra na conta. Cancelou, as ligações param e o resto continua. Preços em validação: o Mais Cuidado ainda não é vendido.</p>
+          <a class="botao botao--coral" href="demo.html">Ver a demonstração</a>
         </article>
       </div>
     </div>
@@ -458,7 +458,7 @@
         <li class="rv"><svg class="ic-linha" aria-hidden="true"><use href="#i-receita"/></svg><h3>Receita lida por IA</h3><p>A família confere cada remédio antes de salvar.</p></li>
         <li class="rv"><svg class="ic-linha" aria-hidden="true"><use href="#i-dados"/></svg><h3>Dados oficiais</h3><p>Tabela CMED da Anvisa e lista do Farmácia Popular, do Ministério da Saúde.</p></li>
         <li class="rv"><svg class="ic-linha" aria-hidden="true"><use href="#i-registro"/></svg><h3>Tudo registrado</h3><p>Cada ligação fica gravada e transcrita, com o que a assistente fez.</p></li>
-        <li class="rv"><svg class="ic-linha" aria-hidden="true"><use href="#i-conector"/></svg><h3>Conector para IA</h3><p>Pergunte no Claude ou no ChatGPT: “meu pai tomou o remédio da pressão hoje?”.</p></li>
+        <li class="rv"><svg class="ic-linha" aria-hidden="true"><use href="#i-conector"/></svg><h3>Conector para IA <span class="planejado planejado--claro">no planejamento</span></h3><p>Em validação: a ideia é poder perguntar no Claude ou no ChatGPT “meu pai tomou o remédio da pressão hoje?”. Ainda não existe.</p></li>
         <li class="rv"><svg class="ic-linha" aria-hidden="true"><use href="#i-cadeado"/></svg><h3>Privacidade (LGPD)</h3><p>Sem aceite, sem ligação. Gravações apagadas em 90 dias.</p></li>
       </ul>
 
@@ -487,7 +487,7 @@
       <div class="faq__lado rv">
         <p class="sobretitulo">Perguntas</p>
         <h2 id="perguntas-titulo" class="titulo-2">O que as famílias mais perguntam</h2>
-        <p>Ficou alguma dúvida? Deixe seu e-mail na <a href="#lista">lista de espera</a> e a gente avisa as novidades por lá.</p>
+        <p>Ficou alguma dúvida? Experimente a <a href="demo.html">demonstração</a>: ela mostra um dia inteiro, com dados fictícios.</p>
       </div>
       <div class="faq__lista rv">
         <details class="pergunta" open>
@@ -522,23 +522,15 @@
     </div>
   </section>
 
-  <!-- 13 · LISTA DE ESPERA -->
+  <!-- 13 · CONVITE PARA A DEMONSTRAÇÃO (sem formulário: o site não coleta nenhum dado) -->
   <section class="contentor secao-cta" id="lista" aria-labelledby="lista-titulo">
     <div class="convite rv">
       <div class="convite__texto">
-        <p class="sobretitulo sobretitulo--claro">Lista de espera</p>
-        <h2 id="lista-titulo" class="titulo-2">Seja uma das primeiras famílias</h2>
-        <p>Deixe seu e-mail. Avisamos quando o Mais Cuidado abrir no iPhone e no Android.</p>
-        <!-- O formulário é recebido pelo lista.php, na própria hospedagem, e a lista fica em dados/lista.csv (ver README). -->
-        <form class="lista" action="lista.php" method="post" novalidate data-form data-ok="Pronto! Você está na lista. Avisamos por e-mail quando o Mais Cuidado abrir.">
-          <input type="hidden" name="acao" value="entrar">
-          <div class="lista__isco" aria-hidden="true"><label for="f-site">Não preencha</label><input id="f-site" name="botcheck" type="text" tabindex="-1" autocomplete="off"></div>
-          <label class="visual-oculto" for="f-email">E-mail</label>
-          <input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="seu@email.com" required aria-describedby="f-estado">
-          <button class="botao botao--coral" type="submit">Quero participar</button>
-          <p class="lista__estado" id="f-estado" role="status" aria-live="polite"></p>
-        </form>
-        <p class="nota nota--clara">Sem spam. Só o aviso de quando abrir. Guardamos só o e-mail: veja a <a href="privacidade.html">política de privacidade</a>.</p>
+        <p class="sobretitulo sobretitulo--claro">Projeto em validação</p>
+        <h2 id="lista-titulo" class="titulo-2">Veja um dia da Dona Cida</h2>
+        <p>A demonstração mostra a receita lida e conferida, o lembrete, a ligação e o aviso para a família, minuto a minuto. Tudo roda no seu navegador, com pessoas e dados fictícios.</p>
+        <p class="acoes"><a class="botao botao--coral" href="demo.html">Ver a demonstração</a></p>
+        <p class="nota nota--clara">Este site não tem cadastro nem lista de espera e não guarda nenhum dado seu: veja a <a href="privacidade.html">política de privacidade</a>.</p>
       </div>
       <picture class="convite__img">
         <source type="image/avif" srcset="assets/img/filha-sorrindo-480.avif 480w, assets/img/filha-sorrindo-1440.avif 1440w" sizes="(min-width: 960px) 560px, 92vw">
@@ -564,8 +556,7 @@
       </ul>
       <ul>
         <li><a href="privacidade.html">Privacidade</a></li>
-        <li><a href="privacidade.html#sair">Tirar meu e-mail da lista</a></li>
-        <li><a href="#lista">Lista de espera</a></li>
+        <li><a href="demo.html">Demonstração</a></li>
       </ul>
     </nav>
   </div>
