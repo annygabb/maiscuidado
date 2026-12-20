@@ -50,7 +50,7 @@ No site, os dois itens em planejamento aparecem com a etiqueta **"no planejament
   - o aviso para a família;
   - a conta dividida entre Juliana e Rafael.
 - **Vídeo do pitch (40 s):** [`midia/pitch.mp4`](midia/pitch.mp4)
-- **Site no ar:** _(link da HostGator)_
+- **Site no ar (HostGator):** https://annygabriellygoncalv1797010220182.2520032.meusitehostgator.com.br/maiscuidado/
 - **Prévia:** https://maiscuidado-dusky.vercel.app/
 
 ### Percurso sugerido para avaliar
